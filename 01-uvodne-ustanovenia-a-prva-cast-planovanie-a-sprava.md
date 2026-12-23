@@ -108,9 +108,11 @@ Odsek 4 viaže navrhovanie komunikácií na slovenské technické normy, technic
 >
 > q) určuje použitie dopravných značiek a dopravných zariadení, povoľuje zriadenie vyhradených parkovísk na diaľniciach, a ak ide o súvisle zastavané územie alebo o územie určené na zastavanie, aj po prerokovaní s obcou,
 >
-> r) sa vyjadruje pri prerokovaní Koncepcie územného rozvoja Slovenska a k územnoplánovacej dokumentácii[1d] v prípadoch, keď sú riešením dotknuté diaľnice,
+> r) sa vyjadruje k návrhu všetkých stupňov územnoplánovacej dokumentácie ako dotknutý orgán podľa osobitného predpisu,[1a] ak sú riešením dotknuté existujúce alebo navrhované diaľnice a cesty I. triedy,
 >
-> s) zabezpečuje finančné transfery obciam na prenesený výkon štátnej správy vo veciach miestnych ciest a účelových ciest.
+> s) podáva podnety na obstaranie územnoplánovacej dokumentácie a jej zmien a doplnkov ako orgán štátnej správy podľa osobitného predpisu,[1b] ak sú riešením dotknuté existujúce alebo navrhované diaľnice a cesty I. triedy,
+>
+> t) zabezpečuje finančné transfery obciam na prenesený výkon štátnej správy vo veciach miestnych ciest a účelových ciest.
 >
 > (4) Okresné úrady v sídle kraja
 >
@@ -120,9 +122,7 @@ Odsek 4 viaže navrhovanie komunikácií na slovenské technické normy, technic
 >
 > c) udeľujú sankcie, ak sa nadrozmerná doprava alebo nadmerná doprava vykonala na diaľnici alebo na ceste bez povolenia,
 >
-> d) určujú použitie dopravných značiek a dopravných zariadení na cestách I. triedy a na cestách I. triedy povoľujú zriadenie vyhradených parkovísk, a ak ide o súvisle zastavané územie alebo o územie určené na zastavanie, aj po prerokovaní s obcou,
->
-> e) sa vyjadrujú pri prerokovaní Koncepcií územného rozvoja regiónov a územných plánov mikroregiónov.[1e]
+> d) určujú použitie dopravných značiek a dopravných zariadení na cestách I. triedy a na cestách I. triedy povoľujú zriadenie vyhradených parkovísk, a ak ide o súvisle zastavané územie alebo o územie určené na zastavanie, aj po prerokovaní s obcou.
 >
 > (5) Okresné úrady
 >
@@ -140,7 +140,7 @@ Odsek 4 viaže navrhovanie komunikácií na slovenské technické normy, technic
 >
 > g) sa vyjadrujú pri prerokovaní územných plánov obcí a zón.[1d]
 >
-> (6) Na činnosti podľa odseku 2 druhej vety, odseku 3 písm. a), b), c), e), f), h), i), j), k), l), m), n), p), q), r) a s), odseku 4 písm. d) a e) a odseku 5 písm. d), f) a g) sa nevzťahujú všeobecné predpisy o správnom konaní.[1]
+> (6) Na činnosti podľa odseku 2 druhej vety, odseku 3 písm. a), b), c), e), f), h), i), j), k), l), m), n), p), q), r) a t), odseku 4 písm. d) a e) a odseku 5 písm. d), f) a g) sa nevzťahujú všeobecné predpisy o správnom konaní.[1]
 >
 > (7) Cestný správny orgán a obec určujú používanie dopravných značiek, dopravných zariadení a povoľujú vyhradené parkoviská podľa odseku 2, odseku 4 písm. d) a odseku 5 písm. f) na základe stanoviska správcu pozemnej komunikácie a stanoviska dopravného inšpektorátu vydaného v rozsahu jeho pôsobnosti podľa osobitných predpisov.[1f]
 >
@@ -148,9 +148,11 @@ Odsek 4 viaže navrhovanie komunikácií na slovenské technické normy, technic
 >
 > (9) Cestný správny orgán môže povoliť zvláštne užívanie diaľnic a ciest podľa odseku 4 písm. b) a odseku 5 písm. b) na základe stanoviska dopravného inšpektorátu vydaného v rozsahu jeho pôsobnosti podľa osobitných predpisov,[1f] v ktorého miestnej pôsobnosti sa zvláštne užívanie pozemných komunikácií začína.
 
-*Poznámka pod čiarou:* [1d] § 20 až 23 zákona č. 200/2022 Z. z. o územnom plánovaní.
+*Poznámka pod čiarou:* [1a] § 15 ods. 1 zákona č. 200/2022 Z. z. o územnom plánovaní v znení neskorších predpisov.
 
-*Poznámka pod čiarou:* [1e] § 20 a 21 zákona č. 200/2022 Z. z.
+*Poznámka pod čiarou:* [1b] § 32 ods. 2 a § 33 ods. 1 zákona č. 200/2022 Z. z. v znení neskorších predpisov.
+
+*Poznámka pod čiarou:* [1d] § 20 až 23 zákona č. 200/2022 Z. z. o územnom plánovaní.
 
 *Poznámka pod čiarou:* [1] Zákon č. 71/1967 Zb. o správnom konaní (správny poriadok).
 
@@ -160,13 +162,15 @@ Ustanovenie § 3 je kľúčovou kompetenčnou normou zákona. Určuje sústavu c
 
 Odsek 2 upravuje postavenie obcí. Miestnu štátnu správu vo veciach miestnych ciest a účelových ciest vykonávajú obce ako prenesený výkon štátnej správy. Obce na týchto cestách určujú použitie dopravných značiek a dopravných zariadení, povoľujú vyhradené parkoviská a prejednávajú priestupky podľa § 22c na úseku miestnych a účelových ciest. Obec teda vystupuje v dvojakej úlohe – ako vlastník a spravidla aj správca miestnej cesty (§ 3d ods. 3 a 5) a súčasne ako orgán štátnej správy; táto kumulácia si vyžaduje dôsledné rozlišovanie, v akom postavení obec koná.
 
-Odsek 3 vymenúva pôsobnosť ministerstva. Ide jednak o koncepčné a riadiace úlohy (hlavné smery cestnej politiky, plán rozvoja diaľnic a ciest vo vlastníctve štátu, štátna koncepcia, sčítanie dopravy, informačný systém zimnej spravodajskej služby), jednak o rozhodovacie právomoci: usporiadanie cestnej siete podľa § 4c [písm. d)], určovanie tried a dopravného charakteru cestných ťahov, výkon štátnej správy vo veciach diaľnic [písm. g)], súhlas s technickým riešením odlišným od noriem [písm. m)], rozhodovanie o opravných prostriedkoch proti rozhodnutiam okresného úradu v sídle kraja [písm. o)] a určovanie dopravného značenia a vyhradených parkovísk na diaľniciach [písm. q)]. Ministerstvo zabezpečuje aj centrálnu evidenciu [písm. f), bližšie § 3h] a finančné transfery obciam na prenesený výkon štátnej správy [písm. s)].
+Odsek 3 vymenúva pôsobnosť ministerstva. Ide jednak o koncepčné a riadiace úlohy (hlavné smery cestnej politiky, plán rozvoja diaľnic a ciest vo vlastníctve štátu, štátna koncepcia, sčítanie dopravy, informačný systém zimnej spravodajskej služby), jednak o rozhodovacie právomoci: usporiadanie cestnej siete podľa § 4c [písm. d)], určovanie tried a dopravného charakteru cestných ťahov, výkon štátnej správy vo veciach diaľnic [písm. g)], súhlas s technickým riešením odlišným od noriem [písm. m)], rozhodovanie o opravných prostriedkoch proti rozhodnutiam okresného úradu v sídle kraja [písm. o)] a určovanie dopravného značenia a vyhradených parkovísk na diaľniciach [písm. q)]. Ministerstvo zabezpečuje aj centrálnu evidenciu [písm. f), bližšie § 3h] a finančné transfery obciam na prenesený výkon štátnej správy, ktoré sú od 1. 1. 2027 uvedené v písmene t) (predtým písm. s)).
 
-Odseky 4 a 5 rozdeľujú pôsobnosť medzi okresné úrady v sídle kraja (cesty I. triedy) a okresné úrady (cesty II. a III. triedy). Osobitný význam má povoľovanie nadrozmernej a nadmernej dopravy, pre ktorú zákon zavádza legislatívne skratky: ak trasa presahuje obvod jedného okresného úradu, povoľuje ju okresný úrad v sídle kraja, a ak presahuje obvod kraja, okresný úrad v sídle kraja, na ktorého území sa preprava začína; inak okresný úrad. Okresné úrady v sídle kraja ďalej ukladajú sankcie za nadrozmernú alebo nadmernú dopravu bez povolenia, okresné úrady prejednávajú priestupky podľa § 22c mimo miestnych a účelových ciest a v druhom stupni preskúmavajú rozhodnutia obcí.
+Od 1. 1. 2027 bola nanovo upravená úloha ministerstva v územnom plánovaní. Podľa písmena r) sa ministerstvo vyjadruje k návrhu všetkých stupňov územnoplánovacej dokumentácie ako dotknutý orgán podľa § 15 ods. 1 zákona č. 200/2022 Z. z. o územnom plánovaní (poznámka [1a]), ak sú riešením dotknuté existujúce alebo navrhované diaľnice a cesty I. triedy. Doterajšie znenie sa obmedzovalo na prerokovanie Koncepcie územného rozvoja Slovenska a na dokumentáciu dotýkajúcu sa diaľnic; nové znenie zahŕňa všetky stupne dokumentácie a rozširuje okruh na cesty I. triedy, a to aj na plánované, ešte nepostavené trasy. Novým písmenom s) získalo ministerstvo oprávnenie podávať podnety na obstaranie územnoplánovacej dokumentácie a jej zmien a doplnkov ako orgán štátnej správy podľa § 32 ods. 2 a § 33 ods. 1 zákona č. 200/2022 Z. z. (poznámka [1b]), opäť ak ide o existujúce alebo navrhované diaľnice a cesty I. triedy. Ministerstvo tak nie je len pasívnym účastníkom prerokovania, ale môže samo iniciovať zmenu územného plánu, ak ho vyžaduje trasa štátnej komunikácie.
 
-Odsek 6 enumeratívne vylučuje na vymenované činnosti všeobecné predpisy o správnom konaní; ide najmä o koncepčné, evidenčné a metodické činnosti a o určovanie dopravného značenia. Odseky 7 až 9 viažu určenie dopravných značiek, povoľovanie vyhradených parkovísk a povoľovanie zvláštneho užívania pre nadrozmernú a nadmernú dopravu na stanoviská správcu komunikácie a dopravného inšpektorátu, pri diaľniciach Ministerstva vnútra Slovenskej republiky.
+Odseky 4 a 5 rozdeľujú pôsobnosť medzi okresné úrady v sídle kraja (cesty I. triedy) a okresné úrady (cesty II. a III. triedy). Osobitný význam má povoľovanie nadrozmernej a nadmernej dopravy, pre ktorú zákon zavádza legislatívne skratky: ak trasa presahuje obvod jedného okresného úradu, povoľuje ju okresný úrad v sídle kraja, a ak presahuje obvod kraja, okresný úrad v sídle kraja, na ktorého území sa preprava začína; inak okresný úrad. Okresné úrady v sídle kraja ďalej ukladajú sankcie za nadrozmernú alebo nadmernú dopravu bez povolenia a určujú dopravné značenie a vyhradené parkoviská na cestách I. triedy; okresné úrady prejednávajú priestupky podľa § 22c mimo miestnych a účelových ciest, v druhom stupni preskúmavajú rozhodnutia obcí a podľa odseku 5 písm. g) sa vyjadrujú pri prerokovaní územných plánov obcí a zón (poznámka [1d]). Od 1. 1. 2027 bolo z odseku 4 vypustené písmeno e), podľa ktorého sa okresné úrady v sídle kraja vyjadrovali pri prerokovaní koncepcií územného rozvoja regiónov a územných plánov mikroregiónov; táto pôsobnosť v zákone už nie je.
 
-Príklad: Dopravca plánuje prepraviť nadrozmerný transformátor z jedného okresu do iného okresu v tom istom kraji. Príslušný na povolenie je okresný úrad v sídle kraja [ods. 4 písm. b)], ktorý rozhodne na základe stanoviska dopravného inšpektorátu, v ktorého pôsobnosti sa preprava začína (ods. 9).
+Odsek 6 enumeratívne vylučuje na vymenované činnosti všeobecné predpisy o správnom konaní; ide najmä o koncepčné, evidenčné a metodické činnosti, o vyjadrenia k územnoplánovacej dokumentácii [ods. 3 písm. r)], o finančné transfery obciam [ods. 3 písm. t)] a o určovanie dopravného značenia. Podávanie podnetov podľa odseku 3 písm. s) v tomto výpočte uvedené nie je. Odsek 6 naďalej odkazuje aj na odsek 4 písm. e), ktorý po novele neexistuje; tento odkaz je bezpredmetný. Odseky 7 až 9 viažu určenie dopravných značiek, povoľovanie vyhradených parkovísk a povoľovanie zvláštneho užívania pre nadrozmernú a nadmernú dopravu na stanoviská správcu komunikácie a dopravného inšpektorátu, pri diaľniciach Ministerstva vnútra Slovenskej republiky.
+
+Príklad: Dopravca plánuje prepraviť nadrozmerný transformátor z jedného okresu do iného okresu v tom istom kraji. Príslušný na povolenie je okresný úrad v sídle kraja [ods. 4 písm. b)], ktorý rozhodne na základe stanoviska dopravného inšpektorátu, v ktorého pôsobnosti sa preprava začína (ods. 9). Ak obec obstaráva zmenu územného plánu, ktorá sa dotýka plánovanej trasy cesty I. triedy, vyžiada si od 1. 1. 2027 vyjadrenie ministerstva ako dotknutého orgánu [ods. 3 písm. r)].
 
 ### § 3a — Špeciálne stavebné úrady
 
@@ -174,25 +178,31 @@ Príklad: Dopravca plánuje prepraviť nadrozmerný transformátor z jedného ok
 
 > (1) Pôsobnosť špeciálneho stavebného úradu[2] pre diaľnice vykonáva ministerstvo.
 >
-> (2) Pôsobnosť špeciálneho stavebného úradu[2] pre cesty I. triedy vykonávajú okresné úrady v sídle kraja.
+> (2) Pôsobnosť špeciálneho stavebného úradu[2] pre cesty I. triedy, ak sú súčasťou projektu verejno-súkromného partnerstva schváleného vládou Slovenskej republiky podľa osobitného predpisu[2aaa] vykonáva ministerstvo.
 >
-> (3) Pôsobnosť špeciálneho stavebného úradu[2] pre cesty II. a III. triedy vykonávajú okresné úrady.
+> (3) Pôsobnosť špeciálneho stavebného úradu[2] pre cesty I. triedy vykonávajú okresné úrady v sídle kraja.
 >
-> (4) Pôsobnosť špeciálneho stavebného úradu[2] pre miestne cesty a účelové cesty vykonávajú obce ako prenesený výkon štátnej správy.
+> (4) Pôsobnosť špeciálneho stavebného úradu[2] pre cesty II. a III. triedy vykonávajú okresné úrady.
 >
-> (5) Ak ide o stavbu pozemnej komunikácie rovnakej triedy okrem diaľnice, ktorá sa má uskutočniť v pôsobnosti dvoch alebo viacerých špeciálnych stavebných úradov, tieto sa dohodnú, ktorý z nich uskutoční konanie o stavebnom zámere a vydá rozhodnutie o stavebnom zámere. Ak sa nedohodnú, ministerstvo určí rozhodnutím špeciálny stavebný úrad, ktorý toto konanie uskutoční a vydá rozhodnutie o stavebnom zámere. Na konanie o určenie príslušnosti špeciálneho stavebného úradu sa nevzťahujú všeobecné predpisy o správnom konaní.[1]
+> (5) Pôsobnosť špeciálneho stavebného úradu[2] pre miestne cesty a účelové cesty vykonávajú obce ako prenesený výkon štátnej správy.
+>
+> (6) Ak ide o stavbu pozemnej komunikácie rovnakej triedy okrem diaľnice, ktorá sa má uskutočniť v pôsobnosti dvoch alebo viacerých špeciálnych stavebných úradov, tieto sa dohodnú, ktorý z nich uskutoční konanie o stavebnom zámere a vydá rozhodnutie o stavebnom zámere. Ak sa nedohodnú, ministerstvo určí rozhodnutím špeciálny stavebný úrad, ktorý toto konanie uskutoční a vydá rozhodnutie o stavebnom zámere. Na konanie o určenie príslušnosti špeciálneho stavebného úradu sa nevzťahujú všeobecné predpisy o správnom konaní.[1]
 
 *Poznámka pod čiarou:* [2] § 16 ods. 1 Stavebného zákona.
+
+*Poznámka pod čiarou:* [2aaa] § 19 ods. 15 zákona č. 523/2004 Z. z. o rozpočtových pravidlách verejnej správy a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
 
 *Poznámka pod čiarou:* [1] Zákon č. 71/1967 Zb. o správnom konaní (správny poriadok).
 
 Ustanovenie § 3a určuje špeciálne stavebné úrady pre stavby pozemných komunikácií. Pozemné komunikácie sú stavbami, na ktoré sa vzťahuje Stavebný zákon (pozri poznámku pod čiarou k tomuto ustanoveniu a § 16 ods. 4), no ich povoľovanie je zverené špecializovaným orgánom s odbornou spôsobilosťou v cestnom hospodárstve.
 
-Rozdelenie pôsobnosti (odseky 1 až 4) kopíruje rozdelenie pôsobnosti cestných správnych orgánov podľa § 3: pre diaľnice je špeciálnym stavebným úradom ministerstvo, pre cesty I. triedy okresné úrady v sídle kraja, pre cesty II. a III. triedy okresné úrady a pre miestne cesty a účelové cesty obce v rámci preneseného výkonu štátnej správy. Tá istá inštitúcia tak spravidla vykonáva štátnu správu, stavebný poriadok aj štátny odborný dozor (§ 3c) nad danou kategóriou komunikácie.
+Rozdelenie pôsobnosti (odseky 1 až 5) v zásade kopíruje rozdelenie pôsobnosti cestných správnych orgánov podľa § 3: pre diaľnice je špeciálnym stavebným úradom ministerstvo, pre cesty I. triedy okresné úrady v sídle kraja, pre cesty II. a III. triedy okresné úrady a pre miestne cesty a účelové cesty obce v rámci preneseného výkonu štátnej správy. Tá istá inštitúcia tak spravidla vykonáva štátnu správu, stavebný poriadok aj štátny odborný dozor (§ 3c) nad danou kategóriou komunikácie.
 
-Odsek 5 rieši pozitívny alebo negatívny kompetenčný stret pri stavbách, ktoré presahujú pôsobnosť viacerých špeciálnych stavebných úradov rovnakej úrovne (okrem diaľnic, kde je príslušnosť vždy jednoznačne daná). Primárne sa úrady dohodnú, ktorý z nich uskutoční konanie o stavebnom zámere a vydá rozhodnutie; ak sa nedohodnú, príslušný úrad určí ministerstvo rozhodnutím. Na toto určenie sa nevzťahujú všeobecné predpisy o správnom konaní, takže nejde o samostatné správne konanie s účastníkmi a odvolaním.
+Od 1. 1. 2027 bol vložený nový odsek 2 a doterajšie odseky 2 až 5 sa prečíslovali na odseky 3 až 6. Podľa odseku 2 vykonáva pôsobnosť špeciálneho stavebného úradu pre cesty I. triedy ministerstvo, ak sú tieto cesty súčasťou projektu verejno-súkromného partnerstva schváleného vládou Slovenskej republiky podľa § 19 ods. 15 zákona č. 523/2004 Z. z. o rozpočtových pravidlách verejnej správy (poznámka [2aaa]). Ide o výnimku z odseku 3: pri bežnej ceste I. triedy zostáva príslušný okresný úrad v sídle kraja, kým pri ceste I. triedy budovanej v rámci vládou schváleného projektu verejno-súkromného partnerstva sa príslušnosť presúva na ministerstvo. Rozhodujúce je, či je cesta súčasťou takého schváleného projektu, nie samotná trieda cesty. Úprava nadväzuje na rozšírenie koncesného rámca v § 3e a umožňuje, aby stavebné povoľovanie diaľnice aj súvisiacich ciest I. triedy v jednom projekte vykonával jeden orgán. Keďže § 16 ods. 1 odkazuje na špeciálny stavebný úrad podľa § 3a, ministerstvo v týchto prípadoch vydáva aj rozhodnutie o stavebnom zámere a vybavuje ohlásenia.
 
-Príklad: Miestna cesta má prechádzať katastrami dvoch susedných obcí. Obce sa dohodnú, že konanie o stavebnom zámere uskutoční jedna z nich; bez dohody by príslušnú obec určilo ministerstvo.
+Odsek 6 rieši kompetenčný stret pri stavbách, ktoré presahujú pôsobnosť viacerých špeciálnych stavebných úradov rovnakej úrovne (okrem diaľnic, kde je príslušnosť vždy jednoznačne daná). Primárne sa úrady dohodnú, ktorý z nich uskutoční konanie o stavebnom zámere a vydá rozhodnutie; ak sa nedohodnú, príslušný úrad určí ministerstvo rozhodnutím. Na toto určenie sa nevzťahujú všeobecné predpisy o správnom konaní, takže nejde o samostatné správne konanie s účastníkmi a odvolaním. Pri cestách I. triedy, ktoré sú súčasťou projektu podľa odseku 2, sa tento postup spravidla neuplatní, pretože príslušnosť ministerstva je daná priamo zákonom.
+
+Príklad: Miestna cesta má prechádzať katastrami dvoch susedných obcí. Obce sa dohodnú, že konanie o stavebnom zámere uskutoční jedna z nich; bez dohody by príslušnú obec určilo ministerstvo. Ak by sa však v rámci vládou schváleného projektu verejno-súkromného partnerstva budoval privádzač kategórie cesty I. triedy k diaľnici, rozhodnutie o stavebnom zámere by vydalo ministerstvo (ods. 2), nie okresný úrad v sídle kraja.
 
 ### § 3b — Pripájanie pozemných komunikácií
 
@@ -264,7 +274,7 @@ Príklad: Pri kontrole cesty III. triedy zamestnanec okresného úradu zistí, �
 
 **Znenie predpisu:**
 
-> (1) Diaľnice a cesty I. triedy vrátane ich prejazdných úsekov cez colné priestory a obce sú vo vlastníctve štátu, ak osobitný predpis[2a] neustanovuje inak. Diaľnice a cesty I. triedy, ktorých verejným obstarávateľom je Slovenská republika na základe koncesnej zmluvy podľa osobitného predpisu[2cba] (ďalej len „koncesné cesty"), sú vo vlastníctve štátu.
+> (1) Diaľnice a cesty I. triedy vrátane ich prejazdných úsekov cez colné priestory a obce sú vo vlastníctve štátu, ak osobitný predpis[2a] neustanovuje inak. Diaľnice a cesty I. triedy, ktorých verejným obstarávateľom je Slovenská republika na základe koncesnej zmluvy (ďalej len „koncesné cesty"), sú vo vlastníctve štátu.
 >
 > (2) Cesty II. triedy a III. triedy vrátane ich prejazdných úsekov cez obce sú vo vlastníctve samosprávneho kraja, ak osobitný predpis[2a] neustanovuje inak. Prejazdné úseky ciest II. a III. triedy cez colné priestory sú vo vlastníctve štátu.
 >
@@ -286,7 +296,7 @@ Príklad: Pri kontrole cesty III. triedy zamestnanec okresného úradu zistí, �
 >
 > f) ak ide o prejazdné úseky cez colné priestory – príslušné colné orgány po dohode s cestným správnym orgánom a správcom diaľnice alebo cesty vedúcej k hraničnému priechodu,
 >
-> g) ak ide o koncesné cesty – koncesionár počas koncesnej lehoty.
+> g) ak ide o koncesné cesty – koncesionár počas koncesnej lehoty ak nie je v koncesnej zmluve dohodnuté inak.
 >
 > (6) Vlastníci a správcovia pozemných komunikácií sú povinní pozemné komunikácie udržiavať v stave zodpovedajúcom účelu, na ktorý sú určené.
 >
@@ -318,8 +328,6 @@ Príklad: Pri kontrole cesty III. triedy zamestnanec okresného úradu zistí, �
 
 *Poznámka pod čiarou:* [2a] Napríklad § 2 zákona Slovenskej národnej rady č. 138/1991 Zb. o majetku obcí v znení neskorších predpisov, zákon č. 639/2004 Z. z. o Národnej diaľničnej spoločnosti a o zmene a doplnení zákona č. 135/1961 Zb. o pozemných komunikáciách (cestný zákon) v znení neskorších predpisov v znení zákona č. 747/2004 Z. z .
 
-*Poznámka pod čiarou:* [2cba] § 14, 15 a § 66 až 69 zákona č. 25/2006 Z. z. o verejnom obstarávaní a o zmene a doplnení niektorých zákonov.
-
 *Poznámka pod čiarou:* [2b] Napríklad § 6 zákona č. 111/1990 Zb. o štátnom podniku v znení zákona Národnej rady Slovenskej republiky č. 304/1995 Z. z.
 
 *Poznámka pod čiarou:* [2ba] Zákon č. 639/2004 Z. z. o Národnej diaľničnej spoločnosti a o zmene a doplnení zákona č. 135/1961 Zb. o pozemných komunikáciách (cestný zákon) v znení neskorších predpisov.
@@ -336,27 +344,41 @@ Príklad: Pri kontrole cesty III. triedy zamestnanec okresného úradu zistí, �
 
 Ustanovenie § 3d upravuje vlastníctvo a správu pozemných komunikácií. Zákon tu stanovuje, kto je vlastníkom jednotlivých kategórií komunikácií a kto ich spravuje; tieto otázky sú rozhodujúce pre zodpovednosť za údržbu (§ 9), za škodu (§ 9a) a pre majetkovoprávne vzťahy.
 
-Odseky 1 až 4 obsahujú pravidlá o vlastníctve. Diaľnice a cesty I. triedy vrátane prejazdných úsekov cez colné priestory a obce sú vo vlastníctve štátu, ak osobitný predpis neustanovuje inak; poznámka pod čiarou príkladmo uvádza zákon o majetku obcí a zákon č. 639/2004 Z. z. o Národnej diaľničnej spoločnosti. Koncesné cesty – diaľnice a cesty I. triedy obstarané štátom na základe koncesnej zmluvy – sú tiež vo vlastníctve štátu (zákon pre ne zavádza legislatívnu skratku). Cesty II. a III. triedy patria samosprávnym krajom, okrem prejazdných úsekov cez colné priestory, ktoré vlastní štát. Miestne cesty patria obciam; miestne cesty pre cestnú nemotorovú dopravu (napr. cyklistické trasy) môžu vlastniť aj štát, kraj alebo iné osoby. Účelové cesty môžu byť vo vlastníctve štátu alebo akýchkoľvek iných osôb.
+Odseky 1 až 4 obsahujú pravidlá o vlastníctve. Diaľnice a cesty I. triedy vrátane prejazdných úsekov cez colné priestory a obce sú vo vlastníctve štátu, ak osobitný predpis neustanovuje inak; poznámka pod čiarou príkladmo uvádza zákon o majetku obcí a zákon č. 639/2004 Z. z. o Národnej diaľničnej spoločnosti. Koncesné cesty – diaľnice a cesty I. triedy, ktorých verejným obstarávateľom je Slovenská republika na základe koncesnej zmluvy – sú tiež vo vlastníctve štátu (zákon pre ne zavádza legislatívnu skratku). Od 1. 1. 2027 odsek 1 pri koncesnej zmluve už neodkazuje na osobitný predpis; rámec koncesnej zmluvy je upravený v § 3e. Cesty II. a III. triedy patria samosprávnym krajom, okrem prejazdných úsekov cez colné priestory, ktoré vlastní štát. Miestne cesty patria obciam; miestne cesty pre cestnú nemotorovú dopravu (napr. cyklistické trasy) môžu vlastniť aj štát, kraj alebo iné osoby. Účelové cesty môžu byť vo vlastníctve štátu alebo akýchkoľvek iných osôb.
 
-Odsek 5 určuje správcov: Národná diaľničná spoločnosť pre diaľnice a cesty podľa schváleného plánu rozvoja vo vlastníctve štátu, právnické osoby zriadené ministerstvom pre ostatné štátne cesty, samosprávny kraj alebo ním založené či zriadené osoby pre jeho cesty, obce alebo nimi založené či zriadené osoby pre ich cesty (s výhradou osobitného predpisu, ktorým je podľa poznámky zákon o hlavnom meste Slovenskej republiky Bratislave), právnické osoby, ktorým slúžia štátne účelové cesty, colné orgány pre prejazdné úseky cez colné priestory a koncesionár pre koncesné cesty počas koncesnej lehoty.
+Odsek 5 určuje správcov: Národná diaľničná spoločnosť pre diaľnice a cesty podľa schváleného plánu rozvoja vo vlastníctve štátu, právnické osoby zriadené ministerstvom pre ostatné štátne cesty, samosprávny kraj alebo ním založené či zriadené osoby pre jeho cesty, obce alebo nimi založené či zriadené osoby pre ich cesty (s výhradou osobitného predpisu, ktorým je podľa poznámky zákon o hlavnom meste Slovenskej republiky Bratislave), právnické osoby, ktorým slúžia štátne účelové cesty, colné orgány pre prejazdné úseky cez colné priestory a koncesionár pre koncesné cesty počas koncesnej lehoty. Od 1. 1. 2027 je správa koncesionára podľa písmena g) dispozitívna: koncesionár spravuje koncesnú cestu počas koncesnej lehoty, ak nie je v koncesnej zmluve dohodnuté inak. Koncesná zmluva tak môže správu alebo jej časť ponechať inému subjektu, napríklad Národnej diaľničnej spoločnosti, alebo rozsah správy koncesionára obmedziť. Zmena nadväzuje na § 3e ods. 1, podľa ktorého koncesionár zodpovedá za navrhovanie, financovanie, výstavbu, prevádzku, správu a údržbu v plnom rozsahu, ak zmluva neurčuje inak. Pri určovaní správcu koncesnej cesty je preto vždy potrebné vychádzať aj z obsahu konkrétnej koncesnej zmluvy.
 
 Odsek 6 ukladá vlastníkom a správcom všeobecnú povinnosť udržiavať komunikácie v stave zodpovedajúcom ich účelu; ide o kľúčovú povinnosť, ktorej porušenie môže viesť k sankcii [§ 22a ods. 1 písm. g)]. Odsek 7 umožňuje správcovi zmluvne zabezpečiť niektoré činnosti prostredníctvom tretej osoby (poznámka odkazuje na zákon o verejnom obstarávaní a Obchodný zákonník); zodpovednosť správcu tým nezaniká. Odsek 8 dovoľuje prenájom súčastí štátnych diaľnic a ciest so súhlasom ministerstva na stavby slúžiace užívateľom (motoresty, motely, čerpacie stanice a pod.).
 
 Odseky 9 až 11 upravujú technickú evidenciu a súčinnosť samosprávnych krajov a obcí so štátom (poskytovanie podkladov, sčítanie dopravy, operačné plány zimnej údržby, informačný systém zimnej spravodajskej služby). Odseky 12 a 13 chránia majetok nadobudnutý krajom podľa tohto zákona: kraj musí zachovať jeho účelové určenie a tento majetok nemožno zaťažiť záložným právom ani postihnúť výkonom rozhodnutia, exekúciou, konkurzným či vyrovnávacím konaním.
 
-Príklad: Veriteľ samosprávneho kraja nemôže v exekúcii postihnúť cestu II. triedy, ktorú kraj nadobudol podľa tohto zákona; ochrana podľa odseku 13 sa však vzťahuje len na majetok nadobudnutý podľa cestného zákona.
+Príklad: Veriteľ samosprávneho kraja nemôže v exekúcii postihnúť cestu II. triedy, ktorú kraj nadobudol podľa tohto zákona; ochrana podľa odseku 13 sa však vzťahuje len na majetok nadobudnutý podľa cestného zákona. Ak koncesná zmluva na úsek diaľnice dohodne, že zimnú údržbu bude naďalej zabezpečovať Národná diaľničná spoločnosť, koncesionár v tomto rozsahu správcom nie je [ods. 5 písm. g)].
 
 ### § 3e — Zabezpečenie výkonu niektorých práv a povinností vlastníka diaľnice a cesty v súvislosti s ich výstavbou a správou
 
 **Znenie predpisu:**
 
-> Obstarávať výstavbu a budúcu správu diaľnice a cesty je možné na základe koncesnej zmluvy podľa osobitného predpisu.[2cba]
+> (1) Obstarávať navrhovanie, financovanie, výstavbu, prevádzku, správu a údržbu diaľnice alebo cesty vrátane existujúcich diaľnic alebo ciest a ich súčastí, je možné na základe koncesnej zmluvy uzavretej postupom podľa osobitného predpisu.[2cba] Ak v koncesnej zmluve nie je dohodnuté inak, zodpovedá koncesionár počas trvania koncesnej zmluvy za činnosti uvedené v prvej vete tohto odseku v plnom rozsahu.
+>
+> (2) Koncesionárom sa na účely tohto zákona rozumie právnická osoba, vybratá na uzavretie koncesnej zmluvy postupom podľa osobitného predpisu.[2cbaa]
+>
+> (3) Koncesnú zmluvu v mene štátu ako vlastníka alebo investora diaľnice alebo cesty I. triedy uzatvára ministerstvo, po jej schválení vládou Slovenskej republiky.
 
-*Poznámka pod čiarou:* [2cba] § 14, 15 a § 66 až 69 zákona č. 25/2006 Z. z. o verejnom obstarávaní a o zmene a doplnení niektorých zákonov.
+*Poznámka pod čiarou:* [2cba] Napríklad § 3, § 4, § 30 a 31 zákona č. 343/2015 Z. z. o verejnom obstarávaní a o zmene a doplnení niektorých zákonov.
 
-Ustanovenie § 3e umožňuje obstarať výstavbu a budúcu správu diaľnice a cesty na základe koncesnej zmluvy podľa osobitného predpisu. Poznámka pod čiarou odkazuje na ustanovenia zákona č. 25/2006 Z. z. o verejnom obstarávaní; komentované znenie tento odkaz ponecháva, hoci iné poznámky zákona (pri § 3d ods. 7) už citujú zákon č. 343/2015 Z. z. o verejnom obstarávaní, a pri aplikácii je preto potrebné vychádzať z aktuálnej právnej úpravy koncesií.
+*Poznámka pod čiarou:* [2cbaa] Zákon č. 343/2015 Z. z. o verejnom obstarávaní a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
 
-Ustanovenie nadväzuje na pojem „koncesné cesty“ (§ 3d ods. 1): diaľnice a cesty I. triedy obstarané na základe koncesnej zmluvy zostávajú vo vlastníctve štátu, avšak ich správu počas koncesnej lehoty vykonáva koncesionár [§ 3d ods. 5 písm. g)]. Ide o právny rámec pre projekty verejno-súkromného partnerstva, v ktorých súkromný partner financuje, buduje a prevádzkuje komunikáciu a štát mu za to poskytuje odplatu podľa koncesnej zmluvy. Vlastníctvo štátu tým nie je dotknuté a po skončení koncesnej lehoty sa správa vracia do režimu § 3d ods. 5 písm. a) alebo b).
+Ustanovenie § 3e upravuje obstarávanie diaľnic a ciest na základe koncesnej zmluvy. Od 1. 1. 2027 bolo prepracované a rozčlenené do troch odsekov; podstatne sa rozšíril predmet koncesie a doplnilo sa vymedzenie koncesionára a príslušnosť na uzavretie zmluvy.
+
+Podľa odseku 1 je na základe koncesnej zmluvy uzavretej postupom podľa osobitného predpisu možné obstarávať navrhovanie, financovanie, výstavbu, prevádzku, správu a údržbu diaľnice alebo cesty, a to vrátane existujúcich diaľnic alebo ciest a ich súčastí. Doterajšie znenie umožňovalo obstarať len výstavbu a budúcu správu; nové znenie pokrýva celý životný cyklus komunikácie a dovoľuje koncesiu aj na už postavené úseky (napríklad ich prevádzku, modernizáciu či údržbu). Poznámka [2cba] odkazuje príkladmo na § 3, § 4, § 30 a 31 zákona č. 343/2015 Z. z. o verejnom obstarávaní; odkaz na zákon č. 25/2006 Z. z., ktorý obsahovalo doterajšie znenie, už v poznámke nie je. Druhá veta odseku 1 zakladá vyvrátiteľnú zákonnú zásadu, že koncesionár počas trvania koncesnej zmluvy zodpovedá za všetky činnosti uvedené v prvej vete v plnom rozsahu, ak koncesná zmluva neurčuje inak. Rozdelenie rizík a povinností medzi štát a koncesionára je teda primárne vecou zmluvy a zákon ho len dopĺňa.
+
+Odsek 2 vymedzuje koncesionára na účely cestného zákona ako právnickú osobu vybratú na uzavretie koncesnej zmluvy postupom podľa osobitného predpisu, ktorým je podľa poznámky [2cbaa] zákon č. 343/2015 Z. z. o verejnom obstarávaní. Koncesionárom preto nemôže byť fyzická osoba a nemôže ním byť subjekt vybraný mimo postupu podľa zákona o verejnom obstarávaní.
+
+Odsek 3 určuje, že koncesnú zmluvu v mene štátu ako vlastníka alebo investora diaľnice alebo cesty I. triedy uzatvára ministerstvo, a to až po jej schválení vládou Slovenskej republiky. Schválenie vládou je podmienkou uzavretia zmluvy. S tým súvisí aj nový § 3a ods. 2, podľa ktorého je ministerstvo špeciálnym stavebným úradom pre cesty I. triedy, ktoré sú súčasťou projektu verejno-súkromného partnerstva schváleného vládou.
+
+Ustanovenie nadväzuje na pojem „koncesné cesty“ (§ 3d ods. 1): diaľnice a cesty I. triedy obstarané na základe koncesnej zmluvy zostávajú vo vlastníctve štátu, avšak ich správu počas koncesnej lehoty vykonáva koncesionár, ak nie je v koncesnej zmluve dohodnuté inak [§ 3d ods. 5 písm. g)]. Ide o právny rámec pre projekty verejno-súkromného partnerstva, v ktorých súkromný partner navrhuje, financuje, buduje, prevádzkuje a udržiava komunikáciu a štát mu za to poskytuje odplatu podľa koncesnej zmluvy. Vlastníctvo štátu tým nie je dotknuté a po skončení koncesnej lehoty sa správa vracia do režimu § 3d ods. 5 písm. a) alebo b).
+
+Príklad: Štát chce zveriť existujúci úsek diaľnice súkromnému partnerovi na modernizáciu a tridsaťročnú prevádzku a údržbu. Od 1. 1. 2027 to § 3e ods. 1 výslovne umožňuje; zmluvu po schválení vládou uzatvára ministerstvo (ods. 3) a koncesionár, vybratý postupom podľa zákona o verejnom obstarávaní, zodpovedá za prevádzku a údržbu v plnom rozsahu, ak zmluva neurčí inak.
 
 ### § 3f — Zabezpečenie výkonu niektorých práv a povinností vlastníka a správcu ciest v súvislosti s ich údržbou
 
@@ -366,11 +388,11 @@ Ustanovenie nadväzuje na pojem „koncesné cesty“ (§ 3d ods. 1): diaľnice 
 >
 > (2) Vlastník alebo správca ciest II. a III. triedy môže zmluvne previesť povinnosť udržiavať cesty II. a III. triedy v stave zodpovedajúcom účelu, na ktorý sú určené, na Národnú diaľničnú spoločnosť[2ba] za cenu dohodnutú v súlade s cenovými predpismi.
 >
-> (3) Na uzatváranie zmlúv podľa odsekov 1 a 2 sa nevzťahujú ustanovenia osobitného predpisu.[2cba]
+> (3) Na uzatváranie zmlúv podľa odsekov 1 a 2 sa nevzťahujú ustanovenia osobitného predpisu.[2cbaa]
 
 *Poznámka pod čiarou:* [2ba] Zákon č. 639/2004 Z. z. o Národnej diaľničnej spoločnosti a o zmene a doplnení zákona č. 135/1961 Zb. o pozemných komunikáciách (cestný zákon) v znení neskorších predpisov.
 
-*Poznámka pod čiarou:* [2cba] § 14, 15 a § 66 až 69 zákona č. 25/2006 Z. z. o verejnom obstarávaní a o zmene a doplnení niektorých zákonov.
+*Poznámka pod čiarou:* [2cbaa] Zákon č. 343/2015 Z. z. o verejnom obstarávaní a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.
 
 Ustanovenie § 3f umožňuje zmluvný presun povinnosti udržiavať cesty v stave zodpovedajúcom ich účelu (§ 3d ods. 6) medzi jednotlivými vlastníkmi a správcami. Účelom je racionalizácia údržby – napríklad keď jeden subjekt má na danom území mechanizmy a personál a môže efektívne udržiavať aj cesty inej triedy.
 
@@ -384,17 +406,27 @@ Výkladovo je významné, že sa prevádza len povinnosť údržby, nie vlastní
 
 **Znenie predpisu:**
 
-> Vlastník diaľnice, cesty a vlastník dotknutého pozemku je povinný v nevyhnutnom rozsahu za jednorazovú úhradu strpieť právo správcu elektronického výberu mýta alebo ním poverenej osoby[2cbb] a správcu výberu úhrady diaľničnej známky alebo ním poverenej osoby[2cbba] na umiestnenie, údržbu a správu zariadení na kontrolu elektronického výberu mýta a zariadení na kontrolu výberu úhrady diaľničnej známky vrátane ich pripojenia na technickú infraštruktúru a inžinierske siete.
+> (1) Vlastník diaľnice, cesty a vlastník dotknutého pozemku je povinný v nevyhnutnom rozsahu za jednorazovú úhradu strpieť právo správcu elektronického výberu mýta alebo ním poverenej osoby[2cbb] a správcu výberu úhrady diaľničnej známky alebo ním poverenej osoby[2cbba] na umiestnenie, údržbu a správu zariadení na kontrolu elektronického výberu mýta a zariadení na kontrolu výberu úhrady diaľničnej známky vrátane ich pripojenia na technickú infraštruktúru a inžinierske siete.
+>
+> (2) Ak nemá vlastník existujúcej stavby diaľnice alebo stavby cesty I. triedy ku dňu účinnosti tohto zákona k nehnuteľnosti pod existujúcou stavbou diaľnice alebo stavbou cesty I. triedy alebo jej časťou vlastnícke alebo iné právo a bolo vydané rozhodnutie o stavebnom zámere, ktorého predmetom je rekonštrukcia, modernizácia, obnova, oprava alebo údržba takejto existujúcej stavby alebo zmeny stavby, vzniká vo verejnom záujme k takejto nehnuteľnosti v prospech vlastníka existujúcej stavby diaľnice alebo stavby cesty I. triedy právo zodpovedajúce vecnému bremenu, okrem prípadov, kedy vecné bremeno vzniklo podľa osobitných predpisov.[2cbbb] Obsahom vecného bremena je právo držať a užívať nehnuteľnosť pod existujúcou stavbou diaľnice alebo stavbou cesty I. triedy vrátane práva umiestniť stavbu a práva uskutočniť jej rekonštrukciu, modernizáciu, obnovu, opravu alebo údržbu alebo zmenu existujúcej stavby diaľnice alebo stavby cesty I. triedy. Vecné bremeno vznikne dňom právoplatnosti rozhodnutia o stavebnom zámere. Návrh na vykonanie záznamu v katastri nehnuteľností podá vlastník existujúcej stavby diaľnice alebo stavby cesty I. triedy v lehote 90 dní od právoplatnosti rozhodnutia o stavebnom zámere. Podkladom na vykonanie záznamu o vecnom bremene v katastri nehnuteľností je geometrický plán[2cbbc] stanovujúci rozsah vecného bremena na nehnuteľnosti, ku ktorej vzniklo v prospech vlastníka existujúcej stavby diaľnice alebo stavby cesty I. triedy právo zodpovedajúce vecnému bremenu. Ak je vlastník nehnuteľnosti obmedzený v dôsledku vecného bremena v obvyklom užívaní nehnuteľnosti, má právo na jednorazovú primeranú náhradu stanovenú znaleckým posudkom za nútené obmedzenie užívania nehnuteľnosti. Ak sa vlastník nehnuteľnosti s vlastníkom existujúcej stavby diaľnice alebo stavby cesty I. triedy na výške primeranej jednorazovej náhrady nedohodnú, každý z nich môže podať súdu návrh na rozhodnutie o výške primeranej jednorazovej náhrady do jedného roka odo dňa uplatnenia si nároku. Lehota na uplatnenie jednorazovej primeranej náhrady začína plynúť dňom zápisu záznamu o práve zodpovedajúcemu vecnému bremenu.
 
 *Poznámka pod čiarou:* [2cbb] § 12 zákona č. 474/2013 Z. z. v znení neskorších predpisov.
 
 *Poznámka pod čiarou:* [2cbba] § 8 ods. 1 zákona č. 488/2013 Z. z. v znení neskorších predpisov.
 
-Ustanovenie § 3g zakladá zákonné obmedzenie vlastníckeho práva vlastníka diaľnice, cesty a vlastníka dotknutého pozemku v prospech správcu elektronického výberu mýta a správcu výberu úhrady diaľničnej známky (alebo nimi poverených osôb). Tieto subjekty majú právo umiestniť, udržiavať a spravovať zariadenia na kontrolu výberu mýta a úhrady diaľničnej známky vrátane ich pripojenia na technickú infraštruktúru a inžinierske siete.
+*Poznámka pod čiarou:* [2cbbb] § 6 zákona č. 639/2004 Z. z. o Národnej diaľničnej spoločnosti a o zmene a doplnení zákona č. 135/1961 Zb. o pozemných komunikáciách (cestný zákon) v znení neskorších predpisov.
 
-Povinnosť strpieť je obmedzená na nevyhnutný rozsah a viazaná na jednorazovú úhradu. Ustanovenie nadväzuje na § 1 ods. 4, podľa ktorého zariadenia na elektronický výber mýta nie sú súčasťou komunikácie – preto je potrebné osobitné právne oprávnenie na ich umiestnenie na cudzej veci. Ide o vecnoprávny titul vyplývajúci priamo zo zákona, ktorý nahrádza zmluvné zriadenie vecného bremena; výška jednorazovej úhrady zákonom stanovená nie je a bude predmetom dohody, prípadne sporu.
+*Poznámka pod čiarou:* [2cbbc] § 34 a 42 zákona Národnej rady Slovenskej republiky č. 162/1995 Z. z. o katastri nehnuteľností a o zápise vlastníckych a iných práv k nehnuteľnostiam (katastrálny zákon) v znení neskorších predpisov.
 
-Príklad: Kontrolný portál mýta má byť umiestnený vedľa cesty I. triedy na pozemku súkromného vlastníka. Vlastník je povinný umiestnenie v nevyhnutnom rozsahu strpieť, má však nárok na jednorazovú úhradu.
+Ustanovenie § 3g upravuje dva zákonné zásahy do vlastníckeho práva k nehnuteľnostiam súvisiacim s diaľnicami a cestami. Od 1. 1. 2027 bolo doterajšie znenie označené ako odsek 1 a doplnil sa nový odsek 2 o vecnom bremene k pozemkom pod existujúcimi diaľnicami a cestami I. triedy.
+
+Odsek 1 zakladá zákonné obmedzenie vlastníckeho práva vlastníka diaľnice, cesty a vlastníka dotknutého pozemku v prospech správcu elektronického výberu mýta a správcu výberu úhrady diaľničnej známky (alebo nimi poverených osôb). Tieto subjekty majú právo umiestniť, udržiavať a spravovať zariadenia na kontrolu výberu mýta a úhrady diaľničnej známky vrátane ich pripojenia na technickú infraštruktúru a inžinierske siete. Povinnosť strpieť je obmedzená na nevyhnutný rozsah a viazaná na jednorazovú úhradu. Ustanovenie nadväzuje na § 1 ods. 4, podľa ktorého zariadenia na elektronický výber mýta nie sú súčasťou komunikácie – preto je potrebné osobitné právne oprávnenie na ich umiestnenie na cudzej veci. Ide o vecnoprávny titul vyplývajúci priamo zo zákona, ktorý nahrádza zmluvné zriadenie vecného bremena; výška jednorazovej úhrady zákonom stanovená nie je a bude predmetom dohody, prípadne sporu.
+
+Odsek 2 rieši dlhodobý problém nevysporiadaných pozemkov pod existujúcimi stavbami diaľnic a ciest I. triedy. Ak vlastník takej stavby nemá ku dňu účinnosti zákona (text hovorí o „dni účinnosti tohto zákona“; zmysel úpravy naznačuje, že ide o deň účinnosti novej úpravy, teda 1. 1. 2027) k pozemku pod stavbou alebo jej časťou vlastnícke ani iné právo a bolo vydané rozhodnutie o stavebnom zámere, ktorého predmetom je rekonštrukcia, modernizácia, obnova, oprava alebo údržba existujúcej stavby alebo zmena stavby, vzniká vo verejnom záujme v jeho prospech právo zodpovedajúce vecnému bremenu. Neuplatní sa, ak vecné bremeno vzniklo podľa osobitných predpisov, ktorými je podľa poznámky [2cbbb] § 6 zákona č. 639/2004 Z. z. o Národnej diaľničnej spoločnosti. Obsahom bremena je právo držať a užívať pozemok pod stavbou vrátane práva umiestniť stavbu a uskutočniť jej rekonštrukciu, modernizáciu, obnovu, opravu, údržbu alebo zmenu. Bremeno vzniká priamo zo zákona dňom právoplatnosti rozhodnutia o stavebnom zámere; zápis do katastra má len evidenčný význam. Návrh na záznam podáva vlastník stavby do 90 dní od právoplatnosti tohto rozhodnutia a podkladom je geometrický plán (poznámka [2cbbc] odkazuje na § 34 a 42 katastrálneho zákona) vymedzujúci rozsah bremena.
+
+Vlastník pozemku, ktorý je bremenom obmedzený v obvyklom užívaní, má právo na jednorazovú primeranú náhradu stanovenú znaleckým posudkom. Lehota na uplatnenie náhrady začína plynúť dňom zápisu záznamu o vecnom bremene. Ak sa strany na výške náhrady nedohodnú, každá z nich môže podať súdu návrh na jej určenie do jedného roka odo dňa uplatnenia nároku. Na rozdiel od odseku 1 tu zákon určuje spôsob stanovenia náhrady (znalecký posudok) a súdnu cestu.
+
+Príklad: Kontrolný portál mýta má byť umiestnený vedľa cesty I. triedy na pozemku súkromného vlastníka. Vlastník je povinný umiestnenie v nevyhnutnom rozsahu strpieť, má však nárok na jednorazovú úhradu (ods. 1). Ak štát ako vlastník cesty I. triedy postavenej pred desaťročiami na súkromnom pozemku získa právoplatné rozhodnutie o stavebnom zámere na jej rekonštrukciu, vznikne mu k pozemku vecné bremeno; vlastník pozemku si môže uplatniť jednorazovú náhradu a pri nezhode navrhnúť súdu jej určenie (ods. 2).
 
 ### § 3h — Centrálna evidencia
 

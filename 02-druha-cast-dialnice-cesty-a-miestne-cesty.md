@@ -548,7 +548,7 @@ Príklad: Správca cesty postaví v zime na susednom poli zásnežky. Vlastník 
 >
 > b) ktorými nedochádza k zmene šírkového usporiadania pozemnej komunikácie ani k zmene jej smerového alebo výškového priebehu trasy,
 >
-> c) ktoré nevyžadujú uzávierku pozemnej komunikácie,
+> c) ktoré nevyžadujú úplnú uzávierku pozemnej komunikácie,
 >
 > d) ktorými sa nezasahuje do práv vyplývajúcich
 >
@@ -564,13 +564,13 @@ Príklad: Správca cesty postaví v zime na susednom poli zásnežky. Vlastník 
 
 *Poznámka pod čiarou:* [6b] § 21 Stavebného zákona.
 
-Ustanovenie § 16 otvára diel o stavbe komunikácií a upravuje povoľovanie stavieb diaľnic, ciest a miestnych ciest. Odsek 1 vyžaduje na začatie stavby a jej zmeny rozhodnutie o stavebnom zámere, ktoré vydáva špeciálny stavebný úrad (§ 3a); ten vybavuje aj ohlásenia. Špeciálny stavebný úrad pre diaľnice je príslušný aj pre stavby na diaľničnom odpočívadle slúžiace užívateľom diaľnic (napr. čerpacie stanice, motoresty prenajaté podľa § 3d ods. 8) a pre stavby súvisiace s ich prevádzkou.
+Ustanovenie § 16 otvára diel o stavbe komunikácií a upravuje povoľovanie stavieb diaľnic, ciest a miestnych ciest. Odsek 1 vyžaduje na začatie stavby a jej zmeny rozhodnutie o stavebnom zámere, ktoré vydáva špeciálny stavebný úrad (§ 3a); ten vybavuje aj ohlásenia. Pri cestách I. triedy, ktoré sú súčasťou vládou schváleného projektu verejno-súkromného partnerstva, je ním od 1. 1. 2027 ministerstvo (§ 3a ods. 2). Špeciálny stavebný úrad pre diaľnice je príslušný aj pre stavby na diaľničnom odpočívadle slúžiace užívateľom diaľnic (napr. čerpacie stanice, motoresty prenajaté podľa § 3d ods. 8) a pre stavby súvisiace s ich prevádzkou.
 
-Odsek 2 vymedzuje práce, pre ktoré postačuje ohlásenie: stavebné úpravy cestného telesa a súčastí, ktorými sa nemení vzhľad ani spôsob užívania, udržiavacie práce, ktoré by mohli ovplyvniť stabilitu, vzhľad alebo životné prostredie, a udržiavacie práce na kultúrnej pamiatke. Odsek 3 vymedzuje udržiavacie práce, ktoré nevyžadujú ani rozhodnutie, ani ohlásenie; podmienky sú kumulatívne – práce nemôžu ovplyvniť stabilitu, vzhľad ani životné prostredie, nemenia šírkové usporiadanie ani smerový či výškový priebeh, nevyžadujú uzávierku a nezasahujú do práv zo styku s dráhou, inou komunikáciou, vedeniami či vodnou stavbou alebo z pripojení a vjazdov.
+Odsek 2 vymedzuje práce, pre ktoré postačuje ohlásenie: stavebné úpravy cestného telesa a súčastí, ktorými sa nemení vzhľad ani spôsob užívania, udržiavacie práce, ktoré by mohli ovplyvniť stabilitu, vzhľad alebo životné prostredie, a udržiavacie práce na kultúrnej pamiatke. Odsek 3 vymedzuje udržiavacie práce, ktoré nevyžadujú ani rozhodnutie, ani ohlásenie; podmienky sú kumulatívne – práce nemôžu ovplyvniť stabilitu, vzhľad ani životné prostredie, nemenia šírkové usporiadanie ani smerový či výškový priebeh, nevyžadujú úplnú uzávierku a nezasahujú do práv zo styku s dráhou, inou komunikáciou, vedeniami či vodnou stavbou alebo z pripojení a vjazdov. Od 1. 1. 2027 sa v písmene c) vyžaduje, aby práce nevyžadovali „úplnú“ uzávierku pozemnej komunikácie; do 31. 12. 2026 vylučovala bezohlasovací režim akákoľvek uzávierka. Práce vykonávané pri čiastočnej uzávierke (napr. uzavretí jedného jazdného pruhu s riadením premávky v druhom) preto môžu byť bez ohlásenia, ak sú splnené ostatné podmienky. Samotnú uzávierku vrátane čiastočnej však treba naďalej povoliť podľa § 7.
 
 Odsek 4 určuje subsidiárne použitie Stavebného zákona. Odseky 5 a 6 vyjadrujú zásadu koncentrácie: súčasťou povoľovania stavby sú aj jej súčasti a vyvolané úpravy podľa § 18 ods. 13 a súčasťou konania sú všetky konania potrebné podľa osobitných predpisov; príslušné orgány majú postavenie dotknutých orgánov a uplatňujú pôsobnosť záväznými stanoviskami. Investor tak získa jedno rozhodnutie pre celú líniovú stavbu vrátane preložiek sietí. Podľa § 24c sa odseky 5 a 6 nevzťahujú na komunikácie, ktorých povoľovacie konania sa skončili do 30. júna 2007.
 
-Príklad: Obec plánuje výmenu asfaltového krytu miestnej cesty bez zmeny šírky a nivelety, pri ktorej treba cestu na dva dni uzavrieť. Keďže práce vyžadujú uzávierku, nesplní sa podmienka odseku 3 písm. c) a obec musí práce ohlásiť špeciálnemu stavebnému úradu.
+Príklad: Obec plánuje výmenu asfaltového krytu miestnej cesty bez zmeny šírky a nivelety. Ak sa práce vykonajú po poloviciach vozovky pri čiastočnej uzávierke a sú splnené aj ostatné podmienky odseku 3, od 1. 1. 2027 nie je potrebné ich ohlásenie; obec však potrebuje povolenie čiastočnej uzávierky podľa § 7. Ak by si práce vyžiadali úplnú uzávierku cesty, podmienka odseku 3 písm. c) by splnená nebola a obec by musela práce ohlásiť špeciálnemu stavebnému úradu.
 
 ### § 17 — Výkup nehnuteľností
 

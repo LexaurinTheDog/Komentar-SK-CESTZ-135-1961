@@ -4,7 +4,7 @@ Odborný komentár k slovenskému cestnému zákonu — **63 jednotiek** (60 par
 
 Cestný zákon je základným verejnoprávnym predpisom o pozemných komunikáciách. Rozdeľuje ich na diaľnice (vrátane rýchlostných ciest), cesty I. až III. triedy, miestne cesty a účelové cesty, určuje ich vlastníkov a správcov, sústavu cestných správnych orgánov, špeciálnych stavebných úradov a orgánov štátneho odborného dozoru a upravuje centrálnu evidenciu. Ďalej upravuje všeobecné užívanie a jeho spoplatnenie, platené parkovanie v obciach, uzávierky a obchádzky, zvláštne užívanie vrátane nadmernej a nadrozmernej dopravy a kontroly rozmerov a hmotností vozidiel, zjazdnosť a schodnosť a zodpovednosť správcov za škodu, ochranu komunikácií a cestné ochranné pásma, povoľovanie stavieb, výkup a vyvlastnenie, styk s vedeniami a inými dielami, pevné prekážky, účelové cesty, pokuty, priestupky a správny delikt prevádzkovateľa vozidla s rozkazným a blokovým konaním.
 
-Konsolidované znenie účinné od **1. 9. 2026**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/1961/135/20260901.html) ([PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/1961/135/ZZ_1961_135_20260901.pdf)). Ide o znenie účinné ku dňu spracovania (21. 12. 2026); Slov-Lex k zákonu eviduje 51 časových znení. Budúce znenie účinné od **1. 1. 2027** je na Slov-Lexe evidované, jeho obsah však tento komentár nevykladá.
+Konsolidované znenie účinné od **1. 1. 2027**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/1961/135/20270101.html) ([PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/1961/135/ZZ_1961_135_20270101.pdf)). Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027 (zákony č. 243/2026 Z. z. a č. 326/2026 Z. z.); prepracované boli ustanovenia § 3, § 3a, § 3d, § 3e, § 3g a § 16. Do 31. 12. 2026 platí znenie účinné od 1. 9. 2026. Slov-Lex k zákonu eviduje 51 časových znení; ku dňu aktualizácie (23. 12. 2026) neeviduje žiadne ďalšie budúce znenie.
 
 ## Obsah
 
@@ -16,7 +16,7 @@ Pozri [INDEX.md](INDEX.md) — prehľad kapitol podľa systematiky zákona. Podr
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 1. 9. 2026) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 1. 1. 2027) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne.
 
 ## Licencia
 
